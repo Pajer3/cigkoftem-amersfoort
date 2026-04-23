@@ -1,26 +1,85 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-creme: #faf3e7;
+  --color-creme-warm: #f5ebd8;
+  --color-ivoor: #fffaf0;
+  --color-roze: #f3d4c3;
+  --color-roze-soft: #f7e1d3;
+  --color-terracotta: #c55a3c;
+  --color-terracotta-deep: #a3462c;
+  --color-koffie: #3d2818;
+  --color-koffie-soft: #60442f;
+  --color-groen: #7a8b5f;
+  --color-boter: #f4cf6a;
+
+  --font-display: var(--font-anton);
+  --font-italic: var(--font-sansita);
+  --font-script: var(--font-allura);
+  --font-sans: var(--font-inter);
+
+  --tracking-display: -0.01em;
+  --tracking-caps: 0.22em;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--color-roze);
+  color: var(--color-koffie);
+  -webkit-font-smoothing: antialiased;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-terracotta);
+  color: var(--color-creme);
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+@utility display {
+  font-family: var(--font-display), "Arial Narrow Bold", sans-serif;
+  font-weight: 400;
+  letter-spacing: var(--tracking-display);
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+@utility italic-bold {
+  font-family: var(--font-italic), Georgia, serif;
+  font-style: italic;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+@utility script {
+  font-family: var(--font-script), "Brush Script MT", cursive;
+  font-weight: 400;
+}
+
+@utility caps-sm {
+  font-family: var(--font-sans), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/* Signature text-clipping-mask utility */
+@utility food-clip {
+  background-image: var(--food-bg, none);
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }

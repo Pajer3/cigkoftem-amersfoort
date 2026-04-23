@@ -1,0 +1,63 @@
+// Auto-generated from scraped Wit-lof Sitedish data
+export type Product = {
+  id: string; slug: string; name: string; category: string;
+  price: number; image: string; desc: string; alcoholic: boolean;
+};
+
+export const PRODUCTS: Product[] = [
+  { id: "670", slug: "chickenbowl", name: "Chickenbowl", category: "Verse gerechten", price: 13.5, image: "", desc: "Pulled chicken, spicysaus, mango, komkommer, wortel, rode kool, edamame, parelcouscous en kruidenmayo", alcoholic: false },
+  { id: "675", slug: "pulled-oesterzwam", name: "Pulled oesterzwam", category: "Verse gerechten", price: 13.5, image: "", desc: "Pulled oesterzwam met sticky soy saus, mango, komkommer, wortel, rode kool, edamame, parelcouscous en lente ui", alcoholic: false },
+  { id: "671", slug: "zalmbowl", name: "Zalmbowl", category: "Verse gerechten", price: 14.75, image: "", desc: "Gerookte zalm, wasabi, zwarte sesam, mango, komkommer, wortel, rode kool, edamame en parelcouscous", alcoholic: false },
+  { id: "672", slug: "milde-kokoscurry", name: "Milde kokoscurry ", category: "Verse gerechten", price: 12.0, image: "", desc: "Met spinazie, cherrytomaatjes, cannellinibonen en rijst", alcoholic: false },
+  { id: "674", slug: "gepofte-gevulde-zoete-aardappel", name: "Gepofte gevulde zoete aardappel", category: "Verse gerechten", price: 12.5, image: "", desc: "Zwarte bonen, mais, paprika, tomaat, avocado, cheddar, limoenmayo, lente ui", alcoholic: false },
+  { id: "655", slug: "kleine-preistamppot-met-vegan-jus", name: "Kleine preistamppot met vegan jus", category: "Stamppotbar", price: 5.5, image: "", desc: "", alcoholic: false },
+  { id: "676", slug: "preistamppot-met-rundergehaktbal-en-vegan-jus", name: "Preistamppot met rundergehaktbal en vegan jus", category: "Stamppotbar", price: 12.45, image: "", desc: "", alcoholic: false },
+  { id: "677", slug: "preistamppot-met-vegan-balletjes-en-vegan-jus", name: "Preistamppot met vegan balletjes en vegan jus", category: "Stamppotbar", price: 12.45, image: "", desc: "", alcoholic: false },
+  { id: "678", slug: "lente-stamppot-met-vegan-jus", name: "Lente stamppot met vegan jus", category: "Stamppotbar", price: 12.45, image: "", desc: "Preistamppot met vegan jus", alcoholic: false },
+  { id: "669", slug: "bananenbrood", name: "Bananenbrood", category: "Nagerechten", price: 4.5, image: "", desc: "", alcoholic: false },
+  { id: "45", slug: "tiramisu", name: "Tiramisu ", category: "Nagerechten", price: 4.5, image: "/assets/gerechten/65119b6d4bff4_589551_wit_lof_Food_tiramisu_1x1.png", desc: "Klassiek Italiaans dessert", alcoholic: false },
+  { id: "647", slug: "cheesecake-met-frambozen-van-wit-lof", name: "Cheesecake met frambozen van Wit Lof", category: "Nagerechten", price: 4.5, image: "/assets/gerechten/69a97d967b28c_589551_WitLof_Food_KleineCheesecake.png", desc: "", alcoholic: false },
+  { id: "646", slug: "huge-cheesecake", name: "Huge cheesecake ", category: "Nagerechten", price: 9.5, image: "", desc: "met frambozensaus, voor 2 a 3 personen", alcoholic: false },
+  { id: "673", slug: "zwarte-bes-crumble", name: "Zwarte bes crumble ", category: "Nagerechten", price: 3.95, image: "", desc: "", alcoholic: false },
+  { id: "662", slug: "vegan-pecan-brownie", name: "Vegan pecan brownie", category: "Nagerechten", price: 3.75, image: "", desc: "Vegan chocolade brownie met pecannoten", alcoholic: false },
+  { id: "410", slug: "raspberry-blondie", name: "Raspberry blondie", category: "Nagerechten", price: 3.75, image: "", desc: "", alcoholic: false },
+  { id: "411", slug: "shortcake-caramel", name: "Shortcake caramel", category: "Nagerechten", price: 4.25, image: "", desc: "", alcoholic: false },
+  { id: "583", slug: "brownie-salted-caramel", name: "Brownie salted caramel", category: "Nagerechten", price: 3.5, image: "", desc: "", alcoholic: false },
+  { id: "535", slug: "honey-pepercorn-nootjes", name: "Honey pepercorn nootjes", category: "Extra", price: 1.95, image: "/assets/gerechten/65c4e435ecece_1683740983.png", desc: "Zakje honey pepercorn nootjes 40 gr", alcoholic: false },
+  { id: "497", slug: "mixed-herbs-nuts", name: "Mixed herbs nuts", category: "Extra", price: 1.95, image: "/assets/gerechten/65524d65a3250_1683740885.png", desc: "Zakje kruiden, zeezout nootjes 40 gr", alcoholic: false },
+  { id: "13", slug: "houten-bestek", name: "Houten bestek", category: "Extra", price: 0.3, image: "", desc: "", alcoholic: false },
+  { id: "328", slug: "honing-mosterddressing", name: "Honing-mosterddressing", category: "Extra", price: 3.95, image: "", desc: "", alcoholic: false },
+  { id: "515", slug: "pecan-cinnamon-energiebar", name: "Pecan cinnamon energiebar", category: "Extra", price: 2.25, image: "/assets/gerechten/65c4e357e7ac1_1333454031.png", desc: "", alcoholic: false },
+  { id: "516", slug: "superfoods-energiebar", name: "Superfoods energiebar", category: "Extra", price: 2.25, image: "/assets/gerechten/65c4e38146d7b_1333454216.png", desc: "", alcoholic: false },
+  { id: "517", slug: "deluxe-energiebar", name: "Deluxe energiebar", category: "Extra", price: 2.25, image: "/assets/gerechten/65c4e3ade2322_1333454266.png", desc: "", alcoholic: false },
+  { id: "495", slug: "olive-lemon-oregano", name: "Olive lemon & oregano", category: "Extra", price: 2.95, image: "/assets/gerechten/65524cbe5d009_olijf.png", desc: "Zakje olijven 50 gram", alcoholic: false },
+  { id: "632", slug: "ginger-lemon-soda", name: "Ginger lemon soda", category: "Dranken", price: 2.95, image: "/assets/gerechten/6800d021cd53e_ginger.png", desc: "", alcoholic: false },
+  { id: "633", slug: "lemon-soda", name: "Lemon soda", category: "Dranken", price: 2.95, image: "/assets/gerechten/6800cfc4e7d0f_lemon.png", desc: "", alcoholic: false },
+  { id: "634", slug: "mango-soda", name: "Mango soda", category: "Dranken", price: 2.95, image: "/assets/gerechten/6800d0713cbf6_mango.png", desc: "", alcoholic: false },
+  { id: "635", slug: "g-t-mocktail", name: "G&T mocktail", category: "Dranken", price: 2.95, image: "/assets/gerechten/6800d23266d65_gent.png", desc: "", alcoholic: false },
+  { id: "32", slug: "biologische-appel-cranberrysap-van-schulp", name: "Biologische appel cranberrysap van Schulp", category: "Dranken", price: 2.95, image: "/assets/gerechten/69a97eba0aeb1_cran.png", desc: "", alcoholic: false },
+  { id: "30", slug: "biologische-appel-peersap-van-schulp", name: "Biologische appel peersap van Schulp ", category: "Dranken", price: 2.95, image: "/assets/gerechten/69a97ecb0db17_peer.png", desc: "", alcoholic: false },
+  { id: "31", slug: "biologische-appelsap-van-schulp", name: "Biologische appelsap van Schulp", category: "Dranken", price: 2.95, image: "/assets/gerechten/6800d6e4f0c18_appel.png", desc: "", alcoholic: false },
+  { id: "75", slug: "aardbei-appelsap-van-schulp", name: "Aardbei-appelsap van Schulp", category: "Dranken", price: 2.95, image: "/assets/gerechten/69a97edfdc9ef_aard.png", desc: "", alcoholic: false },
+  { id: "23", slug: "coca-cola", name: "Coca-Cola", category: "Dranken", price: 2.5, image: "", desc: "", alcoholic: false },
+  { id: "126", slug: "cola-zero", name: "Cola zero", category: "Dranken", price: 2.5, image: "", desc: "", alcoholic: false },
+  { id: "29", slug: "fles-witte-huiswijn-0-75l", name: "Fles witte huiswijn 0,75L.", category: "Dranken", price: 12.0, image: "", desc: "", alcoholic: true },
+  { id: "26", slug: "fles-rode-huiswijn-0-75l", name: "Fles rode huiswijn 0,75L.", category: "Dranken", price: 12.0, image: "", desc: "", alcoholic: true },
+  { id: "25", slug: "heineken-bier", name: "Heineken bier", category: "Dranken", price: 3.25, image: "", desc: "", alcoholic: true },
+  { id: "134", slug: "fedele-pinot-grigio", name: "Fedele - Pinot grigio", category: "Wijnkaart", price: 10.95, image: "/assets/gerechten/65524f588f202_fedelewhite.png", desc: "", alcoholic: false },
+  { id: "84", slug: "cuatro-rayas-verdejo", name: "Cuatro Rayas - Verdejo", category: "Wijnkaart", price: 10.7, image: "/assets/gerechten/655250ac29e6c_Cuatro-Rayas-Verdejo-Castilla-y-Leon-Rueda-Spanje-BIO-716703-800x800.png", desc: "", alcoholic: false },
+  { id: "422", slug: "fedele-nero-d-avola", name: "Fedele - Nero d'avola", category: "Wijnkaart", price: 10.95, image: "/assets/gerechten/65524eb1ca209_OIP.png", desc: "Italië, BIO en vegan rode wijn", alcoholic: false },
+  { id: "100", slug: "cuatro-rayas-tempranillo", name: "Cuatro Rayas - Tempranillo", category: "Wijnkaart", price: 10.7, image: "/assets/gerechten/6552506e81cf8_organico-cuatro-rayas-tempranillo.png", desc: "", alcoholic: false },
+  { id: "651", slug: "pasta-met-kip-en-truffelroomsaus-koelvers", name: "Pasta met kip en truffelroomsaus (koelvers)", category: "Koelvers maaltijden", price: 9.95, image: "", desc: "Penne pasta met kip, truffelroomsaus, champignons, spinazie en kaas", alcoholic: false },
+  { id: "654", slug: "pasta-met-truffelroomsaus-koelvers", name: "Pasta met truffelroomsaus (koelvers)", category: "Koelvers maaltijden", price: 7.95, image: "", desc: "Penne pasta met truffelroomsaus, champignons en kaas", alcoholic: false },
+];
+
+export const CATEGORIES = [
+  { slug: "drank", name: "Dranken", count: 13 },
+  { slug: "dessert", name: "Nagerechten", count: 9 },
+  { slug: "extra", name: "Extra", count: 8 },
+  { slug: "vers", name: "Verse gerechten", count: 5 },
+  { slug: "stamppot", name: "Stamppotbar", count: 4 },
+  { slug: "wijn", name: "Wijnkaart", count: 4 },
+  { slug: "koelvers", name: "Koelvers maaltijden", count: 2 },
+] as const;
