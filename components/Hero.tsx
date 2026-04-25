@@ -1,175 +1,195 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { PRODUCTS } from "@/lib/products";
-
-if (typeof window !== "undefined") {
-  gsap.registerPlugin(ScrollTrigger);
-}
+import { motion } from "motion/react";
 
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
-  const letterRef = useRef<HTMLDivElement>(null);
 
-  const foodInLetter =
-    PRODUCTS.find((p) => p.image && p.name.toLowerCase().includes("bowl")) ||
-    PRODUCTS.find((p) => p.image);
-
-  useGSAP(() => {
-    if (letterRef.current) {
-      gsap.to(letterRef.current, {
-        backgroundPositionY: "70%",
-        ease: "none",
-        scrollTrigger: {
-          trigger: ref.current,
-          start: "top top",
-          end: "bottom top",
-          scrub: true,
-        },
-      });
-    }
-
-    const fades = ref.current?.querySelectorAll<HTMLElement>("[data-hero-fade]");
-    if (fades?.length) {
-      gsap.fromTo(
-        fades,
-        { opacity: 0, y: 20 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 1,
-          ease: "power3.out",
-          stagger: 0.12,
-          delay: 0.15,
-        },
-      );
-    }
-  });
+  useGSAP(
+    () => {
+      // Word-stagger reveal (over flow:hidden mask)
+      const words = ref.current?.querySelectorAll<HTMLElement>("[data-word]");
+      if (words?.length) {
+        gsap.fromTo(
+          words,
+          { y: "115%", opacity: 0 },
+          {
+            y: "0%",
+            opacity: 1,
+            duration: 1,
+            ease: "expo.out",
+            stagger: 0.06,
+            delay: 0.25,
+          },
+        );
+      }
+      // Floating dish — gentle bob + initial drop
+      const dish = ref.current?.querySelector<HTMLElement>("[data-dish]");
+      if (dish) {
+        gsap.fromTo(
+          dish,
+          { y: 60, opacity: 0, scale: 0.92, rotate: -6 },
+          { y: 0, opacity: 1, scale: 1, rotate: 0, duration: 1.4, delay: 0.3, ease: "expo.out" },
+        );
+        gsap.to(dish, {
+          y: -14,
+          rotate: 2,
+          duration: 4,
+          ease: "sine.inOut",
+          yoyo: true,
+          repeat: -1,
+          delay: 1.5,
+        });
+      }
+      // Sun spin
+      const sun = ref.current?.querySelector<HTMLElement>("[data-sun]");
+      if (sun) {
+        gsap.to(sun, {
+          rotation: 360,
+          duration: 60,
+          ease: "none",
+          repeat: -1,
+        });
+      }
+    },
+    { scope: ref },
+  );
 
   return (
     <section
       ref={ref}
-      className="relative min-h-[100svh] w-full bg-creme overflow-hidden flex flex-col"
+      className="relative w-full bg-cream pt-28 md:pt-32 pb-12 md:pb-20 overflow-hidden"
     >
-      {/* Subtle hand-drawn bicycle line-art behind letters */}
-      <svg
-        className="absolute inset-0 w-full h-full pointer-events-none"
-        viewBox="0 0 1600 900"
-        preserveAspectRatio="xMidYMid slice"
+      {/* Decorative sunburst behind the dish */}
+      <div
+        data-sun
         aria-hidden
+        className="absolute top-1/2 right-[-10%] md:right-[5%] w-[55vw] h-[55vw] max-w-[700px] max-h-[700px] -translate-y-1/2 pointer-events-none"
       >
-        <g
-          stroke="#F3D4C3"
-          strokeWidth="2.5"
-          fill="none"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path d="M 100 640 Q 280 580 460 640 T 820 640 Q 1000 580 1180 640 T 1540 640" />
-          <circle cx="380" cy="640" r="80" />
-          <circle cx="1100" cy="640" r="80" />
-          <path d="M 380 640 L 540 500 L 720 640" />
-          <path d="M 720 640 L 900 500 L 1100 640" />
-          <path d="M 540 500 L 580 460" />
-          <path d="M 900 500 L 940 460" />
-        </g>
-      </svg>
-
-      {/* Header */}
-      <header className="relative z-10 max-w-[1600px] mx-auto w-full px-6 md:px-10 pt-6 md:pt-8 flex items-start justify-between gap-6 flex-wrap">
-        <Link
-          href="/"
-          data-hero-fade
-          className="script text-terracotta text-6xl md:text-7xl leading-none"
-        >
-          wit lof
-        </Link>
-        <div
-          data-hero-fade
-          className="flex flex-wrap items-start gap-5 md:gap-8"
-        >
-          <div className="hidden md:flex flex-col items-center">
-            <span className="caps-sm text-koffie">Keuken</span>
-            <span className="italic-bold text-koffie-soft text-sm mt-1">
-              11:00 – 20:00
-            </span>
-          </div>
-          <div className="hidden md:flex flex-col items-center">
-            <span className="caps-sm text-koffie">Bezorgen</span>
-            <span className="italic-bold text-koffie-soft text-sm mt-1">
-              17:00 – 20:30
-            </span>
-          </div>
-          <Link
-            href="/menu"
-            className="hidden md:flex caps-sm items-center bg-koffie hover:bg-terracotta text-creme px-5 py-2.5 rounded-full transition-colors"
-          >
-            Menu
-          </Link>
-          <Link
-            href="/zakelijk"
-            className="hidden md:flex caps-sm items-center text-koffie hover:text-terracotta px-2 py-2.5 transition-colors"
-          >
-            Zakelijk
-          </Link>
-          <Link
-            href="/menu"
-            className="flex caps-sm items-center bg-terracotta hover:bg-terracotta-deep text-creme px-5 py-2.5 rounded-full transition-colors"
-          >
-            Bestellen
-          </Link>
-        </div>
-      </header>
-
-      {/* Giant food-clipped type */}
-      <div className="relative z-10 flex-1 flex items-center justify-center px-2 md:px-6 py-6 md:py-10">
-        <div
-          data-hero-fade
-          ref={letterRef}
-          className="display food-clip w-full text-center select-none"
-          style={{
-            fontSize: "clamp(8rem, 28vw, 24rem)",
-            letterSpacing: "0.01em",
-            backgroundImage: foodInLetter?.image
-              ? `url(${foodInLetter.image})`
-              : undefined,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            lineHeight: "0.85",
-          }}
-        >
-          WIT
-          <span className="block text-terracotta text-[0.4em] leading-none -my-[0.1em]">
-            ♥
-          </span>
-          LOF
-        </div>
+        <svg viewBox="0 0 200 200" className="w-full h-full text-rood/[0.08]">
+          {Array.from({ length: 24 }).map((_, i) => (
+            <rect
+              key={i}
+              x="99"
+              y="0"
+              width="2"
+              height="100"
+              fill="currentColor"
+              transform={`rotate(${(360 / 24) * i} 100 100)`}
+            />
+          ))}
+          <circle cx="100" cy="100" r="40" fill="currentColor" />
+        </svg>
       </div>
 
-      {/* Footer of hero — tagline + welcome */}
-      <div
-        data-hero-fade
-        className="relative z-10 max-w-[1600px] mx-auto w-full px-6 md:px-10 pb-8 md:pb-12 flex flex-wrap gap-6 md:gap-14 items-end justify-between"
-      >
-        <div className="italic-bold text-koffie text-2xl md:text-[clamp(1.8rem,2.4vw,2.6rem)] leading-[1.1] max-w-xl">
-          Gezonde gerechten
-          <br />
-          met liefde bereid{" "}
-          <span className="text-terracotta not-italic">—</span> bezorgd
-          <br />
-          op de fiets in Amersfoort.
-        </div>
-        <div className="max-w-sm">
-          <p className="text-koffie-soft text-sm md:text-base leading-relaxed">
-            Vers uit eigen keuken. Online bestellen, razendsnel thuisbezorgd
-            op onze elektrische fietsen. Kom langs aan de Kamp of laat ons
-            naar u toe fietsen.
-          </p>
-          <p className="italic-bold text-koffie mt-3 text-lg">Welkom!</p>
+      <div className="relative max-w-[1400px] mx-auto px-6 md:px-10 lg:px-16">
+        <div className="grid lg:grid-cols-12 gap-8 md:gap-12 items-center">
+          {/* LEFT — text */}
+          <div className="lg:col-span-7 pt-4 md:pt-10">
+            <motion.div
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.1, duration: 0.5 }}
+              className="inline-flex items-center gap-2 bg-rood-soft text-rood-deep border border-rood/20 rounded-full px-4 py-1.5 mb-7"
+            >
+              <span className="relative flex w-2 h-2">
+                <span className="absolute inline-flex w-full h-full rounded-full bg-rood opacity-60 animate-ping" />
+                <span className="relative inline-flex w-2 h-2 rounded-full bg-rood" />
+              </span>
+              <span className="caps-sm">Vandaag open · Bezorgd binnen 35 min</span>
+            </motion.div>
+
+            <h1 className="display text-ink text-[clamp(2.8rem,8vw,7rem)]">
+              <span className="block overflow-hidden">
+                <span data-word className="inline-block">Vers gerold.</span>
+              </span>
+              <span className="block overflow-hidden">
+                <span data-word className="inline-block">Echt</span>{" "}
+                <span data-word className="inline-block text-rood">vegan.</span>
+              </span>
+              <span className="block overflow-hidden">
+                <span data-word className="inline-block">Helemaal</span>{" "}
+                <span data-word className="inline-block italic font-normal" style={{ fontFamily: "var(--font-serif-family)" }}>
+                  Amersfoort.
+                </span>
+              </span>
+            </h1>
+
+            <motion.div
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.0, duration: 0.6 }}
+            >
+              <p className="mt-7 text-ink-soft text-base md:text-lg leading-relaxed max-w-xl">
+                De authentieke Şanlıurfa-traditie: bulgur, tomatenpasta, kruiden en
+                granaatappel — geen vlees, alleen smaak. Vers bij ons gerold,
+                bij jou bezorgd.
+              </p>
+
+              <div className="mt-8 flex flex-wrap gap-3 items-center">
+                <Link
+                  href="/menu"
+                  className="group inline-flex items-center gap-2.5 bg-rood hover:bg-rood-deep text-cream px-7 py-4 rounded-full transition-colors font-medium text-base"
+                >
+                  Bestel online
+                  <span className="transition-transform group-hover:translate-x-1">→</span>
+                </Link>
+                <Link
+                  href="/menu"
+                  className="inline-flex items-center gap-2.5 border border-ink/20 hover:border-ink text-ink hover:bg-ink/5 px-7 py-4 rounded-full transition font-medium"
+                >
+                  Bekijk het menu
+                </Link>
+              </div>
+
+              <div className="mt-12 pt-7 border-t border-line flex flex-wrap items-center gap-x-8 gap-y-3">
+                <div className="flex items-center gap-1.5">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <svg key={i} width="14" height="14" viewBox="0 0 16 16" className="text-saffraan">
+                      <path d="M8 1l2.2 4.7L15 6.4l-3.6 3.4.9 5L8 12.3l-4.3 2.5.9-5L1 6.4l4.8-.7z" fill="currentColor" />
+                    </svg>
+                  ))}
+                  <span className="ml-2 mono text-sm text-ink">5,0</span>
+                  <span className="caps-sm text-ink-mute">31 reviews</span>
+                </div>
+                <span className="caps-sm text-ink-mute">|</span>
+                <span className="caps-sm text-ink-mute">100% Plantaardig</span>
+                <span className="caps-sm text-ink-mute">|</span>
+                <span className="caps-sm text-ink-mute">Halal · Vegan · Lactosevrij</span>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* RIGHT — hero dish */}
+          <div className="lg:col-span-5 relative">
+            <div data-dish className="relative aspect-square w-full max-w-[520px] mx-auto">
+              <Image
+                src="/assets/menu/65b6a9386ad33_Cigkoftem_famillie_pakket.png"
+                alt="Çiğköfte familie pakket"
+                fill
+                priority
+                quality={95}
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-contain drop-shadow-[0_30px_60px_rgba(156,26,19,0.18)]"
+              />
+            </div>
+            {/* Floating price tag */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.8, rotate: -8 }}
+              animate={{ opacity: 1, scale: 1, rotate: -8 }}
+              transition={{ delay: 1.4, duration: 0.6, type: "spring", bounce: 0.4 }}
+              className="absolute top-[8%] right-[2%] md:right-[6%] bg-rood text-cream rounded-full w-24 h-24 md:w-28 md:h-28 flex flex-col items-center justify-center shadow-xl"
+            >
+              <span className="caps-sm text-cream/80">vanaf</span>
+              <span className="display text-2xl md:text-3xl">€7</span>
+              <span className="caps-sm text-cream/80">per wrap</span>
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>

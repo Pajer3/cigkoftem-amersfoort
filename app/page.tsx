@@ -1,19 +1,19 @@
 import Hero from "@/components/Hero";
-import FeatureDishes from "@/components/FeatureDishes";
-import CategoryTiles from "@/components/CategoryTiles";
-import FietsStory from "@/components/FietsStory";
+import Marquee from "@/components/Marquee";
+import SignatureGrid from "@/components/SignatureGrid";
+import Story from "@/components/Story";
 import Reviews from "@/components/Reviews";
-import VisitStrip from "@/components/VisitStrip";
+import VisitCTA from "@/components/VisitCTA";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <FeatureDishes />
-      <CategoryTiles />
-      <FietsStory />
+      <Marquee />
+      <SignatureGrid />
+      <Story />
       <Reviews />
-      <VisitStrip />
+      <VisitCTA />
     </>
   );
 }

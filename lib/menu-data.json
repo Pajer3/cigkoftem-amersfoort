@@ -1,0 +1,450 @@
+[
+  {
+    "id": "product7",
+    "name": "Familie pakket 40 stuks",
+    "category": "Pakketten",
+    "price": 34.0,
+    "description": "40 stuks çiğköfte (1000 gram), 8 stuks lavas brood, 2 borden met halve krop sla (ongewassen), 2 portie sauzen en 1 liter ayran",
+    "image": "/assets/menu/65b6a8af7e46a_Cigkoftem_famillie_pakket.png"
+  },
+  {
+    "id": "product2",
+    "name": "Wrap normaal",
+    "category": "Wraps",
+    "price": 7.0,
+    "description": "100 gram lavas brood met groente (pikant of mild pikant)",
+    "image": "/assets/menu/65b511b1f2b48_Cigkoftem_wrap.png"
+  },
+  {
+    "id": "product1",
+    "name": "Big wrap",
+    "category": "Wraps",
+    "price": 8.5,
+    "description": "150 gram lavas brood met groente (pikant of mild pikant)",
+    "image": "/assets/menu/65b51175e589b_Cigkoftem_wrap.png"
+  },
+  {
+    "id": "product3",
+    "name": "Falafel wrap",
+    "category": "Wraps",
+    "price": 7.0,
+    "description": "Falafel (100 gram) in lavasbrood, groente",
+    "image": "/assets/menu/65b6a2f292175_Falafel_wrap.png"
+  },
+  {
+    "id": "product62",
+    "name": "Gevulde köfte wrap",
+    "category": "Wraps",
+    "price": 7.5,
+    "description": "Mini gevulde köfte in lavas brood met groente en saus",
+    "image": "/assets/menu/65b6ab9501425_Gevulde_kfte_wrap.png"
+  },
+  {
+    "id": "product65",
+    "name": "Vegetarische nugget wrap",
+    "category": "Wraps",
+    "price": 7.5,
+    "description": "",
+    "image": "/assets/menu/Vegan.svg"
+  },
+  {
+    "id": "product4",
+    "name": "Portie pakket 10 stuks",
+    "category": "Pakketten",
+    "price": 12.0,
+    "description": "10 stuks çiğköfte (250 gram), 2 stuks lavas brood, 1 bord met halve krop sla (ongewassen), peterselie, munt en citroen en 1 portie saus (pikant of mild pikant)",
+    "image": "/assets/menu/65b6a8c4b51b6_Cigkoftem_Pakket.png"
+  },
+  {
+    "id": "product5",
+    "name": "Çiğköfte pakket 15 stuks",
+    "category": "Pakketten",
+    "price": 16.0,
+    "description": "15 stuks çiğköfte (375 gram), 3 stuks lavas brood, 1 bord met halve krop sla (ongewassen), peterselie, munt en citroen en 1 portie saus (pikant of mild pikant)",
+    "image": "/assets/menu/65b6a8dd2b45b_Cigkoftem_Pakket.png"
+  },
+  {
+    "id": "product6",
+    "name": "Çiğköfte pakket 20 stuks",
+    "category": "Pakketten",
+    "price": 19.0,
+    "description": "20 stuks çiğköfte (500 gram), 4 stuks lavas brood, 1 bord met halve krop sla (ongewassen) en 1 portie saus (pikant of mild pikant)",
+    "image": "/assets/menu/65b6a8e9177bc_Cigkoftem_Pakket.png"
+  },
+  {
+    "id": "product8",
+    "name": "Çiğköftem joker pakket",
+    "category": "Pakketten",
+    "price": 24.0,
+    "description": "30 stuks çiğköfte, 4 stuks lavas brood, 1 bord met halve krop sla (ongewassen), peterselie, munt en citroen en 1 saus",
+    "image": "/assets/menu/65b6a90239cf5_Cigkoftem_Pakket.png"
+  },
+  {
+    "id": "product9",
+    "name": "Çiğköftem XL familie pakket",
+    "category": "Pakketten",
+    "price": 47.0,
+    "description": "60 stuks çiğköfte, 12 stuks lavas brood, 3 borden met halve krop sla (ongewassen), peterselie, munt en citroen, 3 sauzen en 1 liter Ayran",
+    "image": "/assets/menu/65b6a91e79c59_Cigkoftem_famillie_pakket.png"
+  },
+  {
+    "id": "product10",
+    "name": "Çiğköftem XXL familie pakket",
+    "category": "Pakketten",
+    "price": 62.0,
+    "description": "80 stuks çiğköfte, 16 stuks lavas brood, 3 borden met halve krop sla (ongewassen), peterselie, munt en citroen, 4 sauzen en 2 liter Ayran",
+    "image": "/assets/menu/65b6a9276cc5e_Cigkoftem_famillie_pakket.png"
+  },
+  {
+    "id": "product11",
+    "name": "Çiğköftem XXXL familie pakket",
+    "category": "Pakketten",
+    "price": 77.0,
+    "description": "100 stuks çiğköfte, 20 stuks lavas brood, 5 borden met halve krop sla (ongewassen), peterselie, munt en citroen, 5 sauzen en 3 liter Ayran",
+    "image": "/assets/menu/65b6a9386ad33_Cigkoftem_famillie_pakket.png"
+  },
+  {
+    "id": "product12",
+    "name": "1 kilo çiğköfte",
+    "category": "Çiğköftem",
+    "price": 27.0,
+    "description": "40 stuks çiğköfte (1000 gram), 2 porties saus, zonder groente en zonder lavas (pikant of mild pikant)",
+    "image": "/assets/menu/65b92223e627f_Cigkoftem_1_Kilo.png"
+  },
+  {
+    "id": "product14",
+    "name": "10 Stuks sushi çiğköftem",
+    "category": "Sushi ciğköftem",
+    "price": 14.0,
+    "description": "Mild of pittig",
+    "image": "/assets/menu/65b6a873ee2ab_Sushi.png"
+  },
+  {
+    "id": "product15",
+    "name": "20 Stuks sushi çiğköftem",
+    "category": "Sushi ciğköftem",
+    "price": 26.0,
+    "description": "Mild of pittig",
+    "image": "/assets/menu/65b9223c001e8_Sushi_20_stuks.png"
+  },
+  {
+    "id": "product16",
+    "name": "Sushi rol Doritos 10 stuks",
+    "category": "Sushi ciğköftem",
+    "price": 15.0,
+    "description": "Mild of pittig",
+    "image": "/assets/menu/65b6a8850950a_Sushi.png"
+  },
+  {
+    "id": "product17",
+    "name": "Sushi rol Doritos 20 stuks",
+    "category": "Sushi ciğköftem",
+    "price": 27.0,
+    "description": "Mild of pittig",
+    "image": "/assets/menu/65b922450eb34_Sushi_20_stuks.png"
+  },
+  {
+    "id": "product19",
+    "name": "Cigkoftem taco 2x",
+    "category": "Çiğköftem taco",
+    "price": 13.0,
+    "description": "",
+    "image": "/assets/menu/65cf5ee4b49bd_Taco_2_stuks.png"
+  },
+  {
+    "id": "product20",
+    "name": "Cigkoftem taco 4x",
+    "category": "Çiğköftem taco",
+    "price": 25.0,
+    "description": "",
+    "image": "/assets/menu/65b9227fa56a7_Taco_4_stuks.png"
+  },
+  {
+    "id": "product64",
+    "name": "Vegetarische nuggets",
+    "category": "Vegetarische nuggets",
+    "price": 1.4,
+    "description": "",
+    "image": "/assets/menu/Vegan.svg"
+  },
+  {
+    "id": "product21",
+    "name": "Mini gevulde köfte",
+    "category": "Gevulde köfte",
+    "price": 1.35,
+    "description": "",
+    "image": "/assets/menu/65b6a828a51cd_Gevulde_Kfte.png"
+  },
+  {
+    "id": "product22",
+    "name": "Gevulde köfte groot",
+    "category": "Gevulde köfte",
+    "price": 2.5,
+    "description": "",
+    "image": "/assets/menu/65b6a8385cb3c_Gevulde_Kfte.png"
+  },
+  {
+    "id": "product23",
+    "name": "Falafel per stuk",
+    "category": "Falafel",
+    "price": 1.2,
+    "description": "",
+    "image": "/assets/menu/65b6a846b86c9_Falafel.png"
+  },
+  {
+    "id": "product24",
+    "name": "Falafel portie",
+    "category": "Falafel",
+    "price": 9.0,
+    "description": "5 stuks falafel<br /> 1 stuk lavas brood<br /> 1 bord groente<br /> Granaatappelsaus",
+    "image": "/assets/menu/65b6a854afbeb_Falafel.png"
+  },
+  {
+    "id": "product25",
+    "name": "Falafel pakket",
+    "category": "Falafel",
+    "price": 17.0,
+    "description": "10 stuks falafel<br /> 2x lavas<br /> 1 bord groente<br /> 1 granaatappelsaus",
+    "image": "/assets/menu/65b922a34b062_Falafel_10_stuks.png"
+  },
+  {
+    "id": "product26",
+    "name": "Granaatappelsaus",
+    "category": "Extra's",
+    "price": 0.75,
+    "description": "Nar ekşisi sosu",
+    "image": "/assets/menu/65cf613defe9f_Sos.png"
+  },
+  {
+    "id": "product27",
+    "name": "Extra groente",
+    "category": "Extra's",
+    "price": 4.0,
+    "description": "IJsbergsla, citroen, peterselie en munt",
+    "image": "/assets/menu/65cf60f5ca1f5_Groente.png"
+  },
+  {
+    "id": "product28",
+    "name": "Extra lavas",
+    "category": "Extra's",
+    "price": 0.9,
+    "description": "",
+    "image": "/assets/menu/65cf60b5d9dac_lavash.png"
+  },
+  {
+    "id": "product29",
+    "name": "Ban sosa granaatappelsaus fles",
+    "category": "Extra's",
+    "price": 6.5,
+    "description": "",
+    "image": "/assets/menu/65cf601fbbeaa_bansosa-granatapfel.png"
+  },
+  {
+    "id": "product30",
+    "name": "Maraş ijs aardbei 100ml",
+    "category": "Desserts",
+    "price": 3.5,
+    "description": "",
+    "image": "/assets/menu/65b6a77e5fc9d_Maras_ijs_Aardbei_100ml.png"
+  },
+  {
+    "id": "product31",
+    "name": "Maraş ijs vanille 100ml",
+    "category": "Desserts",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a794bdde9_Maras_ijs_Vanille_100ml.png"
+  },
+  {
+    "id": "product32",
+    "name": "Maraş ijs chocolade 100ml",
+    "category": "Desserts",
+    "price": 3.5,
+    "description": "",
+    "image": "/assets/menu/65b6a7a4719dc_Maras_ijs_Chocolade_100ml.png"
+  },
+  {
+    "id": "product33",
+    "name": "Maraş ijs naturel 100ml",
+    "category": "Desserts",
+    "price": 3.5,
+    "description": "",
+    "image": "/assets/menu/65b6a7b196f6c_Maras_ijs_Naturel_100ml.png"
+  },
+  {
+    "id": "product34",
+    "name": "Maraş ijs naturel 250ml",
+    "category": "Desserts",
+    "price": 6.5,
+    "description": "",
+    "image": "/assets/menu/65b6a7bccde36_Maras_ijs_Naturel_250__500ml.png"
+  },
+  {
+    "id": "product35",
+    "name": "Maraş ijs naturel 500ml",
+    "category": "Desserts",
+    "price": 11.5,
+    "description": "",
+    "image": "/assets/menu/65b6a7c87c765_Maras_ijs_Naturel_250__500ml.png"
+  },
+  {
+    "id": "product36",
+    "name": "Baklava 4 stuks",
+    "category": "Desserts",
+    "price": 6.0,
+    "description": "",
+    "image": "/assets/menu/65b922b80db5b_Baklava.png"
+  },
+  {
+    "id": "product37",
+    "name": "Baklava 500 gram",
+    "category": "Desserts",
+    "price": 15.0,
+    "description": "",
+    "image": "/assets/menu/65b922c15cb2f_Baklava.png"
+  },
+  {
+    "id": "product38",
+    "name": "Baklava 1 kilo",
+    "category": "Desserts",
+    "price": 30.0,
+    "description": "",
+    "image": "/assets/menu/65b922cad47e2_Baklava.png"
+  },
+  {
+    "id": "product40",
+    "name": "Trilice",
+    "category": "Desserts",
+    "price": 6.0,
+    "description": "",
+    "image": "/assets/menu/65b922ec2131d_Trilice.png"
+  },
+  {
+    "id": "product42",
+    "name": "Sutlac",
+    "category": "Desserts",
+    "price": 6.0,
+    "description": "",
+    "image": "/assets/menu/65b922f879aeb_Firin_Sutlac.png"
+  },
+  {
+    "id": "product61",
+    "name": "profitrol",
+    "category": "Desserts",
+    "price": 6.0,
+    "description": "",
+    "image": "/assets/menu/65b92302a3780_Profiterol.png"
+  },
+  {
+    "id": "product66",
+    "name": "Lotus jar ",
+    "category": "Desserts",
+    "price": 7.0,
+    "description": "",
+    "image": "/assets/menu/65b6a6fbe8412_Ayran_25cl.png"
+  },
+  {
+    "id": "product43",
+    "name": "Ayran",
+    "category": "Dranken",
+    "price": 2.75,
+    "description": "",
+    "image": "/assets/menu/65b6a6fbe8412_Ayran_25cl.png"
+  },
+  {
+    "id": "product49",
+    "name": "Liter ayran",
+    "category": "Dranken",
+    "price": 4.75,
+    "description": "",
+    "image": "/assets/menu/65b6a5ffbcfea_Ayran_33cl.png"
+  },
+  {
+    "id": "product44",
+    "name": "Didi ice tea peach",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a34a50531_Didi_ice_tea_peach.png"
+  },
+  {
+    "id": "product47",
+    "name": "Red Bull Energy Drink 25cl",
+    "category": "Dranken",
+    "price": 3.75,
+    "description": "",
+    "image": "/assets/menu/65b6a469bb3d7_15.png"
+  },
+  {
+    "id": "product46",
+    "name": "Slammers Energy",
+    "category": "Dranken",
+    "price": 2.0,
+    "description": "",
+    "image": "/assets/menu/65b6a36692965_Slammers_energy.png"
+  },
+  {
+    "id": "product53",
+    "name": "Capri-Sun Orange 33cl",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a5331544e_Capri-Sun_Orange_33cl.png"
+  },
+  {
+    "id": "product54",
+    "name": "Capri-Sun Kersen & Granaatappel 33cl",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a53f1efc8_Capri-Sun_Kersen__Granaatappel_33cl.png"
+  },
+  {
+    "id": "product55",
+    "name": "Capri-Sun Mango & Passievrucht 33cl",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a54a1c450_Capri-Sun_Mango__Passievrcuht_33cl.png"
+  },
+  {
+    "id": "product57",
+    "name": "Spa blauw",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a5731a659_11.png"
+  },
+  {
+    "id": "product58",
+    "name": "Spa rood",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a7058e463_12.png"
+  },
+  {
+    "id": "product48",
+    "name": "AA Drink",
+    "category": "Dranken",
+    "price": 3.25,
+    "description": "",
+    "image": "/assets/menu/65b6a489e6430_10.png"
+  },
+  {
+    "id": "product52",
+    "name": "Uludag portakal",
+    "category": "Dranken",
+    "price": 3.0,
+    "description": "",
+    "image": "/assets/menu/65b6a52708178_Uludag_portakal.png"
+  },
+  {
+    "id": "product51",
+    "name": "Salgam pittig1 liter",
+    "category": "Dranken",
+    "price": 4.5,
+    "description": "",
+    "image": "/assets/menu/65b6a4e69ca50_Salgam_suyu_acili.png"
+  }
+]

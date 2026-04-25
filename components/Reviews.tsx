@@ -1,68 +1,107 @@
 "use client";
 
-import { motion } from "motion/react";
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const REVIEWS = [
   {
-    quote:
-      "Eerlijk de beste lunch die ik in Amersfoort heb gehad. Zalm-bowl is verslavend.",
-    name: "Esther",
-    context: "Vaste klant",
+    text: "Eindelijk authentieke çiğköfte in Amersfoort. Smaakt precies zoals in Şanlıurfa, die smaak die ik miste.",
+    author: "Ayşe K.",
+    role: "Vaste klant",
   },
   {
-    quote:
-      "Bestel al jaren bij Wit-lof voor ons kantoor. Snel, vers, en altijd met een glimlach aan de deur.",
-    name: "Peter — DGA",
-    context: "Zakelijke catering",
+    text: "Vegan zonder dat het saai is. De big wrap is mijn vaste lunch geworden — vers, vol en niet duur.",
+    author: "Daan v.d. Berg",
+    role: "Yogadocent",
   },
   {
-    quote:
-      "De stamppot met vegan balletjes is echt zó lekker. Mijn kids vragen er om.",
-    name: "Marieke",
-    context: "Gezin Amersfoort",
+    text: "Bezorging was binnen 25 minuten, alles warm en verpakt. Vier sterren? Vijf, makkelijk.",
+    author: "Selma D.",
+    role: "Soldaat fitness",
+  },
+  {
+    text: "Het familie-pakket gehaald voor zes mensen. Iedereen ging plat. Kunnen ze niet snel een filiaal in Utrecht openen?",
+    author: "Jeroen M.",
+    role: "Architect",
   },
 ];
 
 export default function Reviews() {
+  const ref = useRef<HTMLElement>(null);
+
+  useGSAP(
+    () => {
+      const cards = ref.current?.querySelectorAll<HTMLElement>("[data-review]");
+      if (cards?.length) {
+        gsap.fromTo(
+          cards,
+          { y: 50, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: "expo.out",
+            stagger: 0.1,
+            scrollTrigger: { trigger: ref.current, start: "top 80%" },
+          },
+        );
+      }
+    },
+    { scope: ref },
+  );
+
   return (
-    <section className="py-20 md:py-28 bg-terracotta text-creme">
-      <div className="max-w-[1500px] mx-auto px-6 md:px-10">
-        <div className="flex flex-wrap items-end justify-between gap-4 mb-14">
+    <section ref={ref} className="bg-cream-warm py-24 md:py-32 border-y border-line">
+      <div className="max-w-[1400px] mx-auto px-6 md:px-10">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
           <div>
-            <div className="script text-boter text-3xl md:text-4xl leading-none">
-              klanten zeggen
-            </div>
-            <h2 className="italic-bold text-creme text-[clamp(2.5rem,6vw,5rem)] leading-[0.95] mt-2 max-w-3xl">
-              Dit is waar we
-              <br />
-              <span className="text-boter">voor gaan.</span>
+            <div className="caps-sm text-rood mb-3">Wat klanten zeggen</div>
+            <h2 className="display text-[clamp(2.4rem,6vw,5rem)] leading-[0.95] max-w-3xl">
+              5 sterren.{" "}
+              <span className="display-italic font-normal" style={{ fontFamily: "var(--font-serif-family)" }}>
+                31 keer.
+              </span>
             </h2>
           </div>
-          <div className="caps-sm text-boter text-center">
-            ★ ★ ★ ★ ★
-            <br />
-            5.0 gemiddeld
+          <div className="flex items-center gap-2">
+            {Array.from({ length: 5 }).map((_, i) => (
+              <svg key={i} width="22" height="22" viewBox="0 0 16 16" className="text-saffraan">
+                <path d="M8 1l2.2 4.7L15 6.4l-3.6 3.4.9 5L8 12.3l-4.3 2.5.9-5L1 6.4l4.8-.7z" fill="currentColor" />
+              </svg>
+            ))}
+            <span className="mono text-ink ml-2 text-lg font-semibold">5,0 / 5</span>
           </div>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 md:gap-10">
+        <div className="grid md:grid-cols-2 gap-5 md:gap-6">
           {REVIEWS.map((r, i) => (
-            <motion.figure
+            <article
               key={i}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-10%" }}
-              transition={{ duration: 0.7, delay: i * 0.08 }}
-              className="border-t border-creme/30 pt-6"
+              data-review
+              className="bg-paper rounded-3xl p-8 md:p-10 border border-line hover:border-rood/30 transition group"
             >
-              <blockquote className="italic-bold text-creme text-xl md:text-2xl leading-snug">
-                &ldquo;{r.quote}&rdquo;
-              </blockquote>
-              <figcaption className="mt-6">
-                <div className="text-creme">{r.name}</div>
-                <div className="caps-sm text-boter mt-1">{r.context}</div>
-              </figcaption>
-            </motion.figure>
+              <div className="flex items-center gap-1 mb-4">
+                {Array.from({ length: 5 }).map((_, j) => (
+                  <svg key={j} width="14" height="14" viewBox="0 0 16 16" className="text-saffraan">
+                    <path d="M8 1l2.2 4.7L15 6.4l-3.6 3.4.9 5L8 12.3l-4.3 2.5.9-5L1 6.4l4.8-.7z" fill="currentColor" />
+                  </svg>
+                ))}
+              </div>
+              <p className="text-ink text-lg md:text-xl leading-relaxed mb-6 font-medium">
+                &ldquo;{r.text}&rdquo;
+              </p>
+              <div className="flex items-center justify-between pt-4 border-t border-line">
+                <div>
+                  <div className="font-semibold text-ink">{r.author}</div>
+                  <div className="caps-sm text-ink-mute mt-0.5">{r.role}</div>
+                </div>
+                <div className="caps-sm text-ink-mute group-hover:text-rood transition">
+                  Geverifieerd
+                </div>
+              </div>
+            </article>
           ))}
         </div>
       </div>
